@@ -1,0 +1,32 @@
+[
+    {
+        "codigo": "0001",
+        "nome": "televis\u00e3o",
+        "quantidade": "19",
+        "valor": "50000"
+    },
+    {
+        "codigo": "0002",
+        "nome": "notebook",
+        "quantidade": "24",
+        "valor": "30000"
+    },
+    {
+        "codigo": "00003",
+        "nome": "celular",
+        "quantidade": "120",
+        "valor": "12000"
+    },
+    {
+        "codigo": "0004",
+        "nome": "mesa",
+        "quantidade": "40",
+        "valor": "400"
+    },
+    {
+        "codigo": "0005",
+        "nome": "cadeira",
+        "quantidade": "80",
+        "valor": "60"
+    }
+]
